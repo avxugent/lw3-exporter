@@ -10,13 +10,13 @@
 
 # direct
 prometheus_client==0.26.0
-PyYAML==6.0.3
+PyYAML==6.0.4
 websockets==17.4
 hvac==2.4.0
 
 # transitive
-certifi==2026.10.23
-charset-normalizer==3.5.2
-idna==3.20
+certifi==2026.11.20
+charset-normalizer==3.5.3
+idna==3.21
 requests==2.34.2
 urllib3==2.8.0
